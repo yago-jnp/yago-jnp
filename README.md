@@ -36,7 +36,7 @@
       <td>
         <strong>Integrated High School with Technical Education in Informatics</strong>
         <br />
-        Instituto Federal da Paraíba (IFPB) · Esperança Campus
+        Federal Institute of Education, Science and Technology of Paraíba (IFPB) · Esperança Campus
         <br />
         <sub>2023 – 2025</sub>
       </td>
@@ -45,7 +45,7 @@
       <td>
         <strong>Bachelor's Degree in Computer Science</strong>
         <br />
-        Universidade Estadual da Paraíba (UEPB) · Campina Grande Campus
+        State University of Paraíba (UEPB) · Campina Grande Campus
         <br />
         <sub>2026 – 2029</sub>
       </td>
