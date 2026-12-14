@@ -91,7 +91,15 @@
   </table>
   
   <p>
-    <i>Explore my repositories to discover my projects, implementations, and experiments.</i>
+    <i>
+      Explore 
+      <a 
+        href="https://github.com/yago-jnp?tab=repositories" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        >my repositories
+      </a> 
+      to discover my projects, implementations, and experiments.</i>
   </p>
 </section>
 
@@ -119,7 +127,7 @@
   <tbody align="left">
     <tr>
       <td><strong>Languages</strong></td>
-      <td>HTML5, CSS3, JavaScript, Python, TypeScript, C <!--, Java --></td>
+      <td>HTML5, CSS3, JavaScript, Python, TypeScript, C, Lisp, Clojure <!--, Java --></td>
     </tr>
     <tr>
       <td><strong>Web</strong></td>
@@ -131,7 +139,7 @@
     </tr>
     <tr>
       <td><strong>Back-end</strong></td>
-      <td>Node.js, Express.js, Fastify <!--, NestJS -->, FastAPI <!--, Spring Boot --><!--, Prisma ORM -->, Drizzle ORM, SQLAlchemy, Alembic</td>
+      <td>Node.js, Express.js, Fastify<!--, NestJS -->, FastAPI<!--, Spring Boot --><!--, Prisma ORM -->, Drizzle ORM, SQLAlchemy, Alembic</td>
     </tr>
     <tr>
       <td><strong>Databases</strong></td>
@@ -139,7 +147,7 @@
     </tr>
     <tr>
       <td><strong>Services</strong></td>
-      <td>Vercel, Neon <!--, AWS -->, Firebase</td>
+      <td>Vercel, Neon<!--, AWS -->, Firebase</td>
     </tr>
     <tr>
       <td><strong>DevOps</strong></td>
@@ -168,15 +176,19 @@
       src="https://github-readme-stats.vercel.app/api?username=yago-jnp&show_icons=true&rank_icon=github&theme=dracula&hide_border=true"
       alt="GitHub statistics"
     />
+  </div>
+  
+  <div>
     <img
-      width="45%"
+      width="50%"
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=yago-jnp&layout=compact&langs_count=8&theme=dracula&hide_border=true"
       alt="Most used programming languages"
     />
   </div>
   
   <br />
-  
+
+  <!--
   <div>
     <img
       width="95%"
@@ -184,6 +196,7 @@
       alt="GitHub contribution streak"
     />
   </div>
+  -->
 </section>
 
 ---
